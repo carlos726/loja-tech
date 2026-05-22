@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+}
+
+header{
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header h1{
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.produtos{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.card{
+    background: #1e293b;
+    width: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card h2{
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.card p{
+    font-size: 1.2rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+button{
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    opacity: 0.85;
+    transform: scale(1.05);
+}
